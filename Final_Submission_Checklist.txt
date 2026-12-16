@@ -1,0 +1,11 @@
+FINAL PROJECT CHECKLIST
+[ 1 ] All six main webpages are present.
+[ 2 ] Every page has the shared navigation menu and footer.
+[ 3 ] All navigation links open the correct local HTML page.
+[ 4 ] Both image files are present in the images folder.
+[ 5 ] The content links work.
+[ 6 ] sitemap.html opens and links to the six main webpages.
+[ 7 ] Page_Mapping_Note.txt is included.
+[ 8 ] Team_Contribution_Record.txt is checked and updated to match actual work.
+[ 9 ] Website is uploaded to GitHub Pages.
+[ 10 ] Public URL is copied into README_Project_Guide.txt and the submission.

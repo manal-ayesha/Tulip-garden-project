@@ -1,0 +1,22 @@
+WEBSITE PAGE MAPPING NOTE
+Project: Tulip Garden — From Website Design to Live Website
+
+The final website continues the original Tulip Garden topic and design. The original Home and About Us pages are retained. Four connected pages complete the six-page website.
+
+FINAL WEBSITE MAP AND PRESENTATION ORDER
+1. Home — index.html — presented by Raima
+2. About Us — about.html — presented by Raima
+3. Tulip Collection — tulips.html — presented by Manal
+4. Flower Shop — shop.html — presented by Manal
+5. Care Guide — care.html — presented by Tehreem
+6. Contact — contact.html — presented by Tehreem
+
+CONNECTIONS
+All six pages are connected through the same navigation menu. The Home page also links to About Us, Tulip Collection, Flower Shop and Care Guide. About Us links to Contact, Tulip Collection links to Flower Shop, and Care Guide links to Tulip Collection.
+
+DESIGN AND IMPLEMENTATION NOTES
+The original green colour palette, Georgia font, tulip banner, gardening theme and general content style have been retained. The navigation and footer are consistent across the six pages. The existing image folder and its relative image paths are retained. Small structural and mobile-width improvements were made while keeping the original appearance and using HTML with inline CSS.
+
+The sitemap.html file is a simple visual map for the project. It is a supporting document and is not counted as a seventh content webpage.
+
+The Flower Shop and Contact forms are demonstration-only HTML forms. They do not store orders, send messages, accept payments or connect to a database.

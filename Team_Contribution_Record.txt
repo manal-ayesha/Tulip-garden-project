@@ -1,0 +1,21 @@
+TEAM CONTRIBUTION RECORD
+Project: Tulip Garden — From Website Design to Live Website
+
+This record follows the presentation/page allocation provided by the team.
+
+1. RAIMAH SARWAR
+Assigned webpages: Home (index.html) and About Us (about.html).
+Presentation responsibility: Explain the purpose and layout of the homepage, the website introduction, the shared navigation, and the About Us information and mission.
+
+2. MANAL AYESHA
+Assigned webpages: Tulip Collection (tulips.html) and Flower Shop (shop.html).
+Presentation responsibility: Explain the tulip varieties and images, the links to the Flower Shop, the bouquet table, and the sample order form.
+
+3. TEHREEM HASNAT
+Assigned webpages: Care Guide (care.html) and Contact (contact.html).
+Presentation responsibility: Explain the tulip care information, the contact details, the sample contact form, and the related page links.
+
+SHARED PROJECT RESPONSIBILITIES
+All three team members have reviewed the complete six-page website, checked the navigation and image links, understood the HTML and inline CSS used, and are prepared to explain how the static website works.
+
+
